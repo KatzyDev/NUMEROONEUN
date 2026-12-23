@@ -14,7 +14,7 @@ server.on('connection', (ws, req) => {
     console.log('IP :', req.socket.remoteAddress);
 
     // Message envoyé automatiquement au client
-    ws.send('Bienvenue ! Vous êtes connecté au serveur WebSocket.');
+    ws.send("Félicitation, tu es arrivé jusqu'ici, profite de ce code : '! }:{ +% #o-[;% ;"(;;%{, %; !;;%=$ := =o:'%!: [o};");
 
     ws.on('message', (message) => {
         console.log('Message reçu :', message.toString());
