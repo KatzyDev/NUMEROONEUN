@@ -1,0 +1,22 @@
+
+{
+  "name": "websocket-server",
+  "version": "1.0.0",
+  "description": "Serveur WebSocket avec message automatique à la connexion",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "websocket",
+    "server",
+    "nodejs",
+    "ws"
+  ],
+  "author": "Katzy",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}
